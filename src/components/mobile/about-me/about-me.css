@@ -1,0 +1,8 @@
+div.AboutMePageContent-mobile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  text-align: center;
+  align-items: center;
+  padding: 10%;
+}

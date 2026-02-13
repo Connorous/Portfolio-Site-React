@@ -1,0 +1,45 @@
+div.HomePageContent-mobile {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+div.HomeSection1-mobile {
+  background-image: url("/src/assets/render.png");
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 100%;
+  min-height: 800px;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  align-items: center;
+}
+
+div.HomeSection2-mobile {
+  height: 10%;
+}
+
+img.background-image {
+  width: 90%;
+}
+
+h1.Home-mobile {
+  color: white;
+  font-size: 130px;
+  padding: 0;
+  margin: 0;
+  font-family: "Quintessential", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 307;
+  font-style: normal;
+}
+
+h3.Home-mobile {
+  color: white;
+  font-size: 40px;
+  padding: 0;
+  margin: 0;
+}

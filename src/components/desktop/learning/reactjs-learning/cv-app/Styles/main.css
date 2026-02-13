@@ -1,0 +1,110 @@
+div.cvapp {
+  margin: 0 auto;
+  padding: 1rem;
+  background-color: antiquewhite;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+
+h1.cvapp {
+  text-align: center;
+  font-size: 90px;
+}
+
+div.flex-container-cvapp {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding-left: 5%;
+  padding-right: 5%;
+  font-size: x-large;
+  align-items: center;
+  flex-grow: 2;
+}
+
+div.button-flex-area-cvapp {
+  display: flex;
+  justify-content: start;
+  gap: 12px;
+  padding-left: 5%;
+  padding-right: 5%;
+  font-size: x-large;
+  align-items: center;
+  flex-grow: 2;
+}
+
+div.flex-container-cvapp > button {
+  font-size: normal;
+}
+
+div.flex-container-cvapp > div > input {
+  padding: 12px 20px;
+  border-radius: 4px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  width: 80%;
+}
+
+div.flex-container-cvapp > div > textarea {
+  padding: 12px 20px;
+  border-radius: 4px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  width: 80%;
+  height: 150%;
+  font-size: larger;
+}
+
+div.flex-container-cvapp > div {
+  width: 100%;
+}
+
+section {
+  background-color: #fffbf2;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+section.cvapp > div {
+  width: 100%;
+}
+
+button.cvapp {
+  border-width: 5px;
+  font-size: normal;
+  background-color: #324f68;
+  color: white;
+  transition: background-color 0.25s;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding-top: 1%;
+  padding-bottom: 1%;
+  padding-left: 2%;
+  padding-right: 2%;
+}
+
+input.cvapp {
+  font-size: x-large;
+}
+
+button.plusButton-cvapp {
+  padding: 5px;
+  font-size: 35px;
+  background-color: #324f68;
+  color: white;
+  transition: background-color 0.25s;
+  border-radius: 8px;
+  border: 1px solid transparent;
+}
+
+button.plusButton-cvapp:hover {
+  background-color: #446c8e;
+}
+
+div.left-container-cvapp {
+  padding-left: 5px;
+}
+
+div.cvapp {
+  text-align: left;
+}

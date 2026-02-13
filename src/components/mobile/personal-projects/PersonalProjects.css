@@ -1,0 +1,112 @@
+div.ProjectPage-mobile {
+  width: 90%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-content: space-around;
+  justify-content: space-around;
+  background-color: white;
+}
+
+div.ProjectPage > p {
+  margin: 2%;
+}
+
+h1.smaller {
+  font-size: 50px;
+}
+
+h1 {
+  font-size: 50px;
+}
+
+h3.mobile {
+  color: white;
+}
+
+h4 {
+  text-align: left;
+  margin-left: 2%;
+  font-size: 23px;
+}
+
+p {
+  text-align: left;
+  font-size: 20px;
+}
+
+div.androidapp-img-grid {
+  display: flex;
+  width: 90%;
+  height: 80%;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  text-align: center;
+  align-content: center;
+  justify-self: center;
+  align-self: center;
+}
+
+div.androidapp-img-grid > img {
+  width: 23%;
+  margin: 2%;
+}
+
+div.androidapp-img-grid > a {
+  width: 100%;
+}
+
+div.androidapp-img-grid > a > img {
+  width: 70%;
+}
+
+div.Unreal-gifs-flex-mobile {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-left: 2%;
+  margin-right: 2%;
+}
+
+div.Unreal-gifs-flex-mobile > img {
+  width: 50%;
+  outline: none;
+}
+
+div.h4logo-flex-mobile {
+  display: flex;
+  align-self: flex-start;
+  justify-content: flex-start;
+  margin-left: 2%;
+  font-size: 23px;
+  align-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+}
+
+div.android-mobile {
+  background-color: #8fa840;
+  color: white;
+  padding-left: 7%;
+  padding-right: 7%;
+  width: 100%;
+}
+
+div.webapp-mobile {
+  background-color: #628786;
+  color: white;
+  padding-left: 7%;
+  padding-right: 7%;
+  width: 100%;
+}
+
+div.gamedev-mobile {
+  background-color: #d47a00;
+  color: white;
+  padding-left: 7%;
+  padding-right: 7%;
+  width: 100%;
+}
